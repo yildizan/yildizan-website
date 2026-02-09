@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <title>Anıl Yıldız</title>
@@ -30,9 +30,6 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link href="css/styles.css" rel="stylesheet">
   <link href="css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- font awesome -->
-  <script defer src="js/font-awesome.js"></script>
 </head>
 <body>
 
@@ -56,19 +53,19 @@
           I like 🛩️ flying, 🎸 playing guitar and 🚴 cycling.
         </p>
         <div class="d-flex justify-content-center">
-          <a class="btn m-1" href="http://newsfrom.news" target="_blank">
+          <a class="btn btn-secondary m-1" href="http://newsfrom.news" target="_blank">
             <img class="icon" src="assets/newsfrom.jpg"></i>
             <span class="left-margin">NewsFrom</span>
           </a>
-          <a class="btn m-1" href="https://www.linkedin.com/in/anil-yildiz" target="_blank">
+          <a class="btn btn-secondary m-1" href="https://www.linkedin.com/in/anil-yildiz" target="_blank">
             <i class="fab fa-linkedin fa-lg" style="color: #0077B5"></i>
             <span class="left-margin">LinkedIn</span>
           </a>
-          <a class="btn m-1" href="https://github.com/yildizan" target="_blank">
+          <a class="btn btn-secondary m-1" href="https://github.com/yildizan" target="_blank">
             <i class="fab fa-github fa-lg"></i>
             <span class="left-margin">GitHub</span>
           </a>
-          <a class="btn m-1" href="mailto:anil.yildiz@outlook.com.tr">
+          <a class="btn btn-secondary m-1" href="mailto:anil.yildiz@outlook.com.tr">
             <i class="fas fa-envelope" style="color: #DBA40B"></i>
             <span class="left-margin">Contact</span>
           </a>
@@ -78,29 +75,7 @@
   </div>
 
   <script src="js/bootstrap.bundle.min.js"></script>
-  <script type="text/javascript">
-
-    const hours = new Date().getHours();
-    const isDayTime = hours > 8 && hours < 20;
-
-    let htmlAttr;
-    let btnClass;
-    if (isDayTime) {
-      htmlAttr = 'light';
-      btnClass = 'btn-light';
-    } else {
-      htmlAttr = 'dark';
-      btnClass = 'btn-secondary';
-    }
-
-    const html = document.documentElement;
-    html.setAttribute('data-bs-theme', htmlAttr);
-
-    const buttons = document.getElementsByClassName('btn');
-    Array.prototype.forEach.call(buttons, function(button) {
-      button.classList.add(btnClass);
-    });
-
-  </script>
+  <script defer src="js/font-awesome.js"></script>
+  <script src="js/theme.js"></script>
 </body>
 </html>
